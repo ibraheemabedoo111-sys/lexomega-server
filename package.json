@@ -1,0 +1,8 @@
+{
+  "name": "lexomega-event-server",
+  "version": "1.0.0",
+  "description": "Event broadcast server for LEX-Omega",
+  "main": "event-server.js",
+  "scripts": { "start": "node event-server.js" },
+  "engines": { "node": ">=18" }
+}
